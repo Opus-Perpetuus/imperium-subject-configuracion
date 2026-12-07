@@ -1,0 +1,16 @@
+{
+  "health": {
+    "status": 200,
+    "ms": 0,
+    "body": {
+      "status": "ok",
+      "service": "subject-configuracion",
+      "ready": true,
+      "time": "2026-12-07T00:42:11.538Z"
+    }
+  },
+  "manifest_technicalId": "subject-configuracion",
+  "manifest_status": 200,
+  "root_ok": true,
+  "pasa": true
+}
