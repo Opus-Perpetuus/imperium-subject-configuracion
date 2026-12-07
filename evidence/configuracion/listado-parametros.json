@@ -1,0 +1,1575 @@
+{
+  "id": "subject-configuracion.listado-parametros",
+  "ruta": "GET /configuration",
+  "esperado": "HTTP 200",
+  "muta": "no",
+  "via": "núcleo /api/m (sesión interna semilla)",
+  "status": 200,
+  "ms": 14,
+  "body": {
+    "data": [
+      {
+        "id": "4b2f34a24e3b468f81906edd",
+        "name": "Activar PIN de sesiones POS",
+        "description": "Permite habilitar o deshabilitar el requerimiento de PIN para las sesiones POS.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-pos-pins-enabled",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.931Z",
+        "updated_at": "2026-12-06T19:15:49.931Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "true",
+        "type": "checkbox",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "fdbc1fa350ce4be0b3780263",
+        "name": "Activar historias",
+        "description": "Publicaciones que duran 24 horas, con la audiencia que elige quien publica.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-chat-stories-enabled",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.955Z",
+        "updated_at": "2026-12-06T19:15:49.955Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "true",
+        "type": "checkbox",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "92a3b4e6903348eeaefb27f1",
+        "name": "Activar llamadas y videollamadas",
+        "description": "Permite llamadas de voz y video desde el chat, 1:1 y en grupo, y las reuniones.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-calls-enabled",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.945Z",
+        "updated_at": "2026-12-06T19:15:49.945Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "true",
+        "type": "checkbox",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "b3b4e7b948444cdd9d9d8cd6",
+        "name": "Activar mensajería interinstancia",
+        "description": "Permite enviar mensajes federados entre instancias configuradas.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-messaging-interinstance-enabled",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.943Z",
+        "updated_at": "2026-12-06T19:15:49.943Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "false",
+        "type": "checkbox",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "706f666097ab4e4eab531839",
+        "name": "Activar mensajería interna",
+        "description": "Habilita el sistema interno de mensajería operativa.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-messaging-enabled",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.936Z",
+        "updated_at": "2026-12-06T19:15:49.936Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "true",
+        "type": "checkbox",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "2d0c62814e41481588a8f5dd",
+        "name": "Activar soporte público",
+        "description": "Habilita el formulario público de tickets de soporte en la ruta /public.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-support-public-enabled",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.932Z",
+        "updated_at": "2026-12-06T19:15:49.932Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "true",
+        "type": "checkbox",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "58147d1cf93c4c97ac579016",
+        "name": "Actualizar apps a versiones nuevas del registro",
+        "description": "Si está en SI, las apps se actualizan también a la versión más nueva publicada en el registro aunque el catálogo del servidor aún no la pida: con el botón al momento y solas (si la actualización automática está en SI) tras la espera. Si está en NO, esas versiones solo se muestran y las apps van a la versión del catálogo.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-subject-auto-update-discovered",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.939Z",
+        "updated_at": "2026-12-06T19:15:49.939Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "false",
+        "type": "switch",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "b76f315ec44844eda549900e",
+        "name": "Actualizar apps automáticamente",
+        "description": "Si está en SI, las apps instaladas se actualizan solas cuando el catálogo trae una versión nueva. Si está en NO, cada actualización se lanza a mano desde Configuración → Módulos.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-subject-auto-update-enabled",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.938Z",
+        "updated_at": "2026-12-06T19:15:49.938Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "false",
+        "type": "switch",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "8938e52eeac14e7ea3daedfe",
+        "name": "Agua MSSQL: base de datos",
+        "description": "Nombre de la base de datos en el SQL Server externo.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-agua-mssql-database",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.986Z",
+        "updated_at": "2026-12-06T19:15:49.986Z",
+        "is_system": false,
+        "model_id": null,
+        "module_id": "agua",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "f97bb208717441c2a6178988",
+        "name": "Agua MSSQL: contraseña",
+        "description": "Contraseña de conexión al SQL Server externo.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-agua-mssql-password",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.985Z",
+        "updated_at": "2026-12-06T19:15:49.985Z",
+        "is_system": false,
+        "model_id": null,
+        "module_id": "agua",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "4b46319510b44649a1a08644",
+        "name": "Agua MSSQL: puerto",
+        "description": "Puerto del servidor SQL Server externo.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-agua-mssql-port",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.983Z",
+        "updated_at": "2026-12-06T19:15:49.983Z",
+        "is_system": false,
+        "model_id": null,
+        "module_id": "agua",
+        "value": "1433",
+        "type": "number",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "d2230fcfbcfb488daa472961",
+        "name": "Agua MSSQL: servidor",
+        "description": "Host o IP del servidor SQL Server externo (SIMAPA).",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-agua-mssql-server",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.982Z",
+        "updated_at": "2026-12-06T19:15:49.982Z",
+        "is_system": false,
+        "model_id": null,
+        "module_id": "agua",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "a123c05c825b421d8e61910f",
+        "name": "Agua MSSQL: usuario",
+        "description": "Usuario de conexión al SQL Server externo.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-agua-mssql-user",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.984Z",
+        "updated_at": "2026-12-06T19:15:49.984Z",
+        "is_system": false,
+        "model_id": null,
+        "module_id": "agua",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "d10a145c83cc466b9439cd2f",
+        "name": "Agua: URL pública de consulta (QR)",
+        "description": "URL pública para consulta de contrato (código QR del ticket). Usa un placeholder de EMPRESA, nunca un dominio municipal.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-agua-public-url",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.988Z",
+        "updated_at": "2026-12-06T19:15:49.988Z",
+        "is_system": false,
+        "model_id": null,
+        "module_id": "agua",
+        "value": "https://ejemplo.empresa.local/consulta-agua",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "7132b40c47734f90a6d1f7c0",
+        "name": "Agua: habilitar conexión MSSQL (SIMAPA)",
+        "description": "Activa la sincronización opcional con el sistema externo MSSQL (SIMAPA). Desactivado, el sistema de agua opera 100% sobre MongoDB.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-agua-mssql-enabled",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.981Z",
+        "updated_at": "2026-12-06T19:15:49.981Z",
+        "is_system": false,
+        "model_id": null,
+        "module_id": "agua",
+        "value": "false",
+        "type": "checkbox",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "c8bd03f35d154b6eb1b7c45f",
+        "name": "Agua: tecnología de impresión de tickets",
+        "description": "Selecciona la conexión para imprimir tickets de lectura: 'escpos' (QZ Tray — Epson y mini-impresoras tipo Zebra ESC/POS) o 'zpl' (Zebra BrowserPrint — impresoras Zebra ZPL).",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-agua-print-mode",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.987Z",
+        "updated_at": "2026-12-06T19:15:49.987Z",
+        "is_system": false,
+        "model_id": null,
+        "module_id": "agua",
+        "value": "escpos",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "cdcc3af2510a4498a0f86ac5",
+        "name": "Alto del logo",
+        "description": "Alto del logo de marca en pixeles",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-branding-logo-height",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.926Z",
+        "updated_at": "2026-12-06T19:15:49.926Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "number",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "ae4d0d98611c4e57952db2ce",
+        "name": "Ancho del logo",
+        "description": "Ancho del logo de marca en pixeles",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-branding-logo-width",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.926Z",
+        "updated_at": "2026-12-06T19:15:49.926Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "number",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "c37e278299e54c9aa848962d",
+        "name": "Api key interinstancia",
+        "description": "Api key compartida entre instancias para validar tickets y mensajes entrantes.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-messaging-interinstance-api-key",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.945Z",
+        "updated_at": "2026-12-06T19:15:49.945Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "6a31274c1cb54c298c8c153a",
+        "name": "Color del logo",
+        "description": "Color del logo de la empresa: original (colores del archivo), theme (color de texto del tema activo) o primary (color primario del tema). Con theme o primary el logo se pinta como silueta y cambia de color con cada tema; conviene un SVG/PNG de un solo color con fondo transparente.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-branding-logo-color",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.928Z",
+        "updated_at": "2026-12-06T19:15:49.928Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "original",
+        "type": "select",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "3a42b247a8f84e30948caebd",
+        "name": "Comercial · Cola activa",
+        "description": "Si está en SI, enviar a comercial encola el documento. Si está en NO, la solicitud queda enviada a comercial.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-comercial-cola-activa",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:50.002Z",
+        "updated_at": "2026-12-06T19:15:50.002Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "false",
+        "type": "switch",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "450931ace2494e88b3a0e154",
+        "name": "Comercial · Concepto del Pedido",
+        "description": "Código del concepto de Pedido en la empresa de CONTPAQi Comercial. Sigue pendiente de leerse en el laboratorio.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-comercial-pedido-concepto",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:50.000Z",
+        "updated_at": "2026-12-06T19:15:50.000Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "PENDIENTE: leer en el laboratorio",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "27b887ea08574977ad4482da",
+        "name": "Comercial · Serie del Pedido",
+        "description": "Código de la serie del Pedido en la empresa de CONTPAQi Comercial. Sigue pendiente de leerse en el laboratorio.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-comercial-pedido-serie",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:50.001Z",
+        "updated_at": "2026-12-06T19:15:50.001Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "PENDIENTE: leer en el laboratorio",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "dcaa474a60dd448c8d5e0351",
+        "name": "Correo · Conexión segura (SSL/TLS)",
+        "description": "Usa conexión segura (TLS implícito, puerto 465) para el SMTP propio.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-email-smtp-secure",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.966Z",
+        "updated_at": "2026-12-06T19:15:49.966Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "false",
+        "type": "checkbox",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "9a004904bad34a758724867e",
+        "name": "Correo · Contraseña SMTP",
+        "description": "Contraseña de autenticación del servidor SMTP propio (solo modo 'custom').",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-email-smtp-pass",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.968Z",
+        "updated_at": "2026-12-06T19:15:49.968Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "password",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "59bace5a7cdd4dd6b3ebc981",
+        "name": "Correo · Dominio de la aplicación",
+        "description": "Dominio público de la app usado para construir los enlaces de los correos (ej. https://miciudad.gob.mx). Si se deja vacío se infiere de la petición.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-email-app-domain",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.971Z",
+        "updated_at": "2026-12-06T19:15:49.971Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "0590f96e25b54e8785fe2d94",
+        "name": "Correo · Host SMTP",
+        "description": "Host del servidor SMTP propio (solo se usa en modo 'custom').",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-email-smtp-host",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.964Z",
+        "updated_at": "2026-12-06T19:15:49.964Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "mail.codice-progressio.online",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "0171fa25679b4a738c701540",
+        "name": "Correo · Nombre de la aplicación",
+        "description": "Nombre de la aplicación mostrado en los correos del sistema.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-email-app-name",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.970Z",
+        "updated_at": "2026-12-06T19:15:49.970Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "9e4ce56c7813484bb2e4899d",
+        "name": "Correo · Puerto SMTP",
+        "description": "Puerto del servidor SMTP propio (solo se usa en modo 'custom'). Típicamente 587 o 465.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-email-smtp-port",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.965Z",
+        "updated_at": "2026-12-06T19:15:49.965Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "587",
+        "type": "number",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "33e62c8dd7f14105919d2193",
+        "name": "Correo · Remitente (from)",
+        "description": "Remitente de los correos del sistema (ej. 'EMPRESA NUEVA <correo@dominio.example>'). Si se deja vacío se usa el usuario SMTP.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-email-from",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.969Z",
+        "updated_at": "2026-12-06T19:15:49.969Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "9a087651b5c8400b9e05d39b",
+        "name": "Correo · Requerir activación de cuenta",
+        "description": "Si está activo, los usuarios nuevos nacen inactivos y deben activar su cuenta mediante un enlace enviado por correo.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-email-require-activation",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.972Z",
+        "updated_at": "2026-12-06T19:15:49.972Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "false",
+        "type": "checkbox",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "4d534d7351324bcca0f3f36f",
+        "name": "Correo · Usuario SMTP",
+        "description": "Usuario de autenticación del servidor SMTP propio (solo modo 'custom').",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-email-smtp-user",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.966Z",
+        "updated_at": "2026-12-06T19:15:49.966Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "3dd71cf185e047e6ab74b747",
+        "name": "Endpoint interinstancia",
+        "description": "Endpoint base remoto para enrutar tickets y mensajes interinstancia.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-messaging-interinstance-endpoint",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.944Z",
+        "updated_at": "2026-12-06T19:15:49.944Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "a0bf5a402fab46d299e4cf75",
+        "name": "Espera antes de instalar versiones nuevas (horas)",
+        "description": "Horas que debe tener publicada una versión nueva del registro antes de instalarse sola. Da margen para retirarla si sale con fallas. En un servidor de prueba puede ser 0.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-subject-auto-update-min-age-hours",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.940Z",
+        "updated_at": "2026-12-06T19:15:49.940Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "24",
+        "type": "number",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "48bb1b97b71e4eeca1efb1c4",
+        "name": "Fondo del login interno",
+        "description": "Imagen de fondo del inicio de sesión interno. Vacío conserva la fotografía de esa pantalla.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-login-background",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.929Z",
+        "updated_at": "2026-12-06T19:15:49.929Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "image",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "55ed5d35b2824b2a80c5c4c1",
+        "name": "Fondo del login público",
+        "description": "Imagen de fondo del inicio de sesión público. Vacío conserva la fotografía de esa pantalla.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-login-background-publico",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.930Z",
+        "updated_at": "2026-12-06T19:15:49.930Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "image",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "7dde8d09dbbf4878ac35b2b0",
+        "name": "IA · API key de Anthropic",
+        "description": "API key de Anthropic (console.anthropic.com) para el proveedor 'anthropic'.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-ai-extraction-anthropic-api-key",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.976Z",
+        "updated_at": "2026-12-06T19:15:49.976Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "9d6aa80e54214e43b4abfdac",
+        "name": "IA · API key de opencode",
+        "description": "API key de opencode (opencode.ai) — obligatoria para el proveedor 'opencode'.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-ai-extraction-opencode-api-key",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.975Z",
+        "updated_at": "2026-12-06T19:15:49.975Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "8bcd3272a9ed42cfa0ab8d63",
+        "name": "IA · Endpoint de opencode",
+        "description": "URL base de la API de opencode (Zen); vacío usa https://opencode.ai/zen/v1.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-ai-extraction-opencode-endpoint",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.974Z",
+        "updated_at": "2026-12-06T19:15:49.974Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "7e99dca1fc3444ac9a45f6b2",
+        "name": "IA · Modelo de Anthropic",
+        "description": "Modelo de Anthropic a usar (p. ej. claude-opus-4-8); vacío usa el modelo por defecto.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-ai-extraction-anthropic-model",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.977Z",
+        "updated_at": "2026-12-06T19:15:49.977Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "3fcb1ac108384ac899b12069",
+        "name": "IA · Modelo de opencode",
+        "description": "Modelo de opencode Zen a usar (p. ej. deepseek-v4-flash-free, big-pickle, north-mini-code-free); vacío usa el modelo por defecto.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-ai-extraction-opencode-model",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.975Z",
+        "updated_at": "2026-12-06T19:15:49.975Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "deepseek-v4-flash-free",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "dadef81ac90a4f97bef0fad9",
+        "name": "IA · Proveedor de extracción",
+        "description": "Proveedor de IA usado para extraer datos de documentos y consultas (valores: 'opencode' o 'anthropic').",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-ai-extraction-provider",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.973Z",
+        "updated_at": "2026-12-06T19:15:49.973Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "opencode",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "03a7a408d5d54cd0b193055d",
+        "name": "Imprimir turnos directo (APK/escritorio) en lugar de Zebra Browser Print",
+        "description": "Si está en SI, el ticket del turno sale por la impresora del equipo (app Android, app de escritorio o ayudante local). Si está en NO, por Zebra Browser Print.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-turnos-impresion-directa",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:50.003Z",
+        "updated_at": "2026-12-06T19:15:50.003Z",
+        "is_system": false,
+        "model_id": null,
+        "module_id": "ticketing-system-turn",
+        "value": "false",
+        "type": "switch",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "d13b170645ef46fc835f1ced",
+        "name": "Inventario · Permitir existencia negativa",
+        "description": "Si está en SÍ (por defecto), las salidas de inventario (surtir pedidos, ventas de caja, salidas manuales, entregas de bultos y cancelar devoluciones de caja) se registran aunque la existencia del producto y del almacén quede negativa. Si está en NO, ninguna salida puede dejar existencia negativa y se bloquea; un pedido offline que se sincroniza sin existencia lleva un aviso.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-inventory-allow-negative-stock",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.920Z",
+        "updated_at": "2026-12-06T19:15:49.920Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "true",
+        "type": "switch",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "1c4e5895bb9140d8a11dfa1a",
+        "name": "Inventario · Ubicación de tránsito de entrada",
+        "description": "Ubicación informativa que etiqueta la mercancía en camino (comprada, aún no recibida).",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-inventory-transito-entrada-location",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.922Z",
+        "updated_at": "2026-12-06T19:15:49.922Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "inventory-internal-location-in-transit-in",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "b5fbb236f43448f28d7aa589",
+        "name": "Inventario · Ubicación por defecto de recepción",
+        "description": "Ubicación destino donde aterriza la mercancía al confirmar una recepción de compra. Por defecto el Almacén de recepciones (permite acomodo por escaneo). Cambia a Almacén general solo si no usas acomodo por ubicación.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-inventory-recepcion-default-location",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-06T19:15:49.918Z",
+        "updated_at": "2026-12-06T19:15:49.918Z",
+        "is_system": true,
+        "model_id": null,
+        "module_id": "NA",
+        "value": "inventory-internal-location-receptions",
+        "type": "text",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "5fcf8fb16a564f5dab1f0d6e",
+        "name": "Listas de opciones | subject-control-emergencias/asociaciones",
+        "description": "Opciones que no son estatus para subject-control-emergencias/asociaciones.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-general-option-lists-subject-control-emergencias-asociaciones",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-07T00:22:50.228Z",
+        "updated_at": "2026-12-07T00:22:50.228Z",
+        "is_system": false,
+        "model_id": "subject-control-emergencias/asociaciones",
+        "module_id": "subject-control-emergencias/asociaciones",
+        "value": {
+          "lists": [
+            {
+              "label": "Tipo de interacción",
+              "options": [
+                {
+                  "label": "Llamada",
+                  "value": "llamada",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Correo",
+                  "value": "correo",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Carta",
+                  "value": "carta",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "En persona",
+                  "value": "persona",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Registro",
+                  "value": "registro",
+                  "is_user_defined": false
+                }
+              ],
+              "list_key": "tipo_interaccion",
+              "field_name": "tipo_interaccion"
+            }
+          ],
+          "model_id": "subject-control-emergencias/asociaciones",
+          "module_id": "subject-control-emergencias/asociaciones",
+          "module_name": "subject-control-emergencias/asociaciones"
+        },
+        "type": "general-option-lists-by-module",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "c7c80564ecb94635a4f3e712",
+        "name": "Listas de opciones | subject-control-emergencias/registro-emergencias",
+        "description": "Opciones que no son estatus para subject-control-emergencias/registro-emergencias.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-general-option-lists-subject-control-emergencias-registro-emergencias",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": {},
+        "payload": {
+          "id": "c7c80564ecb94635a4f3e712",
+          "_id": "c7c80564ecb94635a4f3e712",
+          "ref": "configuration-general-option-lists-subject-control-emergencias-registro-emergencias",
+          "_ref": "configuration-general-option-lists-subject-control-emergencias-registro-emergencias",
+          "name": "Listas de opciones | subject-control-emergencias/registro-emergencias",
+          "type": "general-option-lists-by-module",
+          "state": null,
+          "value": {
+            "lists": [
+              {
+                "label": "Riesgos añadidos",
+                "options": [
+                  {
+                    "label": "Fuego",
+                    "value": "fuego",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Gas",
+                    "value": "gas",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Electricidad",
+                    "value": "electricidad",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Derrumbes",
+                    "value": "derrumbes",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Violencia",
+                    "value": "violencia",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Sustancias peligrosas",
+                    "value": "sustancias_peligrosas",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Desprendimientos",
+                    "value": "desprendimientos",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Animales peligrosos",
+                    "value": "animales_peligrosos",
+                    "is_user_defined": false
+                  }
+                ],
+                "list_key": "riesgos_anadidos",
+                "field_name": "riesgos_anadidos"
+              },
+              {
+                "label": "Recursos externos",
+                "options": [
+                  {
+                    "label": "UVI Móvil",
+                    "value": "uvi_movil",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "SVB",
+                    "value": "svb",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Bomberos",
+                    "value": "bomberos",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Policía o Guardia Civil",
+                    "value": "policia_guardia_civil",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Servicios sociales",
+                    "value": "servicios_sociales",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Unidades caninas de rescate",
+                    "value": "unidades_caninas",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "UME",
+                    "value": "ume",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Psicólogos",
+                    "value": "psicologos",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Servicios funerarios",
+                    "value": "servicios_funerarios",
+                    "is_user_defined": false
+                  }
+                ],
+                "list_key": "recursos_externos",
+                "field_name": "recursos_externos"
+              }
+            ],
+            "model_id": "subject-control-emergencias/registro-emergencias",
+            "module_id": "subject-control-emergencias/registro-emergencias",
+            "module_name": "subject-control-emergencias/registro-emergencias"
+          },
+          "user_id": null,
+          "model_id": "subject-control-emergencias/registro-emergencias",
+          "createdAt": "2026-12-07T00:22:50.260Z",
+          "is_active": true,
+          "is_system": false,
+          "module_id": "subject-control-emergencias/registro-emergencias",
+          "updatedAt": "2026-12-07T00:22:50.260Z",
+          "created_at": "2026-12-07T00:22:50.260Z",
+          "created_by": null,
+          "updated_at": "2026-12-07T00:22:50.260Z",
+          "custom_data": {},
+          "description": "Opciones que no son estatus para subject-control-emergencias/registro-emergencias.",
+          "search_field": null
+        },
+        "created_at": "2026-12-07T00:22:50.260Z",
+        "updated_at": "2026-12-07T00:22:50.359Z",
+        "is_system": false,
+        "model_id": "subject-control-emergencias/registro-emergencias",
+        "module_id": "subject-control-emergencias/registro-emergencias",
+        "value": {
+          "lists": [
+            {
+              "label": "Riesgos añadidos",
+              "options": [
+                {
+                  "label": "Fuego",
+                  "value": "fuego",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Gas",
+                  "value": "gas",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Electricidad",
+                  "value": "electricidad",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Derrumbes",
+                  "value": "derrumbes",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Violencia",
+                  "value": "violencia",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Sustancias peligrosas",
+                  "value": "sustancias_peligrosas",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Desprendimientos",
+                  "value": "desprendimientos",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Animales peligrosos",
+                  "value": "animales_peligrosos",
+                  "is_user_defined": false
+                }
+              ],
+              "list_key": "riesgos_anadidos",
+              "field_name": "riesgos_anadidos"
+            },
+            {
+              "label": "Recursos externos",
+              "options": [
+                {
+                  "label": "UVI Móvil",
+                  "value": "uvi_movil",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "SVB",
+                  "value": "svb",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Bomberos",
+                  "value": "bomberos",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Policía o Guardia Civil",
+                  "value": "policia_guardia_civil",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Servicios sociales",
+                  "value": "servicios_sociales",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Unidades caninas de rescate",
+                  "value": "unidades_caninas",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "UME",
+                  "value": "ume",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Psicólogos",
+                  "value": "psicologos",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Servicios funerarios",
+                  "value": "servicios_funerarios",
+                  "is_user_defined": false
+                }
+              ],
+              "list_key": "recursos_externos",
+              "field_name": "recursos_externos"
+            }
+          ],
+          "model_id": "subject-control-emergencias/registro-emergencias",
+          "module_id": "subject-control-emergencias/registro-emergencias",
+          "module_name": "subject-control-emergencias/registro-emergencias"
+        },
+        "type": "general-option-lists-by-module",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "9433c4b38c444758882c4475",
+        "name": "Listas de opciones | subject-control-emergencias/rescate-animal",
+        "description": "Opciones que no son estatus para subject-control-emergencias/rescate-animal.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-general-option-lists-subject-control-emergencias-rescate-animal",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": {},
+        "payload": {
+          "id": "9433c4b38c444758882c4475",
+          "_id": "9433c4b38c444758882c4475",
+          "ref": "configuration-general-option-lists-subject-control-emergencias-rescate-animal",
+          "_ref": "configuration-general-option-lists-subject-control-emergencias-rescate-animal",
+          "name": "Listas de opciones | subject-control-emergencias/rescate-animal",
+          "type": "general-option-lists-by-module",
+          "state": null,
+          "value": {
+            "lists": [
+              {
+                "label": "Sexo",
+                "options": [
+                  {
+                    "label": "Macho",
+                    "value": "macho",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Hembra",
+                    "value": "hembra",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "No sabe",
+                    "value": "no_sabe",
+                    "is_user_defined": false
+                  }
+                ],
+                "list_key": "sexo",
+                "field_name": "sexo"
+              },
+              {
+                "label": "Tamaño",
+                "options": [
+                  {
+                    "label": "Grande",
+                    "value": "grande",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Mediano",
+                    "value": "mediano",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Pequeño",
+                    "value": "pequeno",
+                    "is_user_defined": false
+                  }
+                ],
+                "list_key": "tamano",
+                "field_name": "tamano"
+              },
+              {
+                "label": "Derivado a",
+                "options": [
+                  {
+                    "label": "Clínica veterinaria",
+                    "value": "clinica_veterinaria",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Centro de protección animal",
+                    "value": "centro_proteccion",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "APA",
+                    "value": "apa",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Policía local",
+                    "value": "policia_local",
+                    "is_user_defined": false
+                  },
+                  {
+                    "label": "Agentes forestales",
+                    "value": "agentes_forestales",
+                    "is_user_defined": false
+                  }
+                ],
+                "list_key": "derivado_a",
+                "field_name": "derivado_a"
+              }
+            ],
+            "model_id": "subject-control-emergencias/rescate-animal",
+            "module_id": "subject-control-emergencias/rescate-animal",
+            "module_name": "subject-control-emergencias/rescate-animal"
+          },
+          "user_id": null,
+          "model_id": "subject-control-emergencias/rescate-animal",
+          "createdAt": "2026-12-07T00:22:50.388Z",
+          "is_active": true,
+          "is_system": false,
+          "module_id": "subject-control-emergencias/rescate-animal",
+          "updatedAt": "2026-12-07T00:22:50.396Z",
+          "created_at": "2026-12-07T00:22:50.388Z",
+          "created_by": null,
+          "updated_at": "2026-12-07T00:22:50.396Z",
+          "custom_data": {},
+          "description": "Opciones que no son estatus para subject-control-emergencias/rescate-animal.",
+          "search_field": null
+        },
+        "created_at": "2026-12-07T00:22:50.388Z",
+        "updated_at": "2026-12-07T00:22:50.406Z",
+        "is_system": false,
+        "model_id": "subject-control-emergencias/rescate-animal",
+        "module_id": "subject-control-emergencias/rescate-animal",
+        "value": {
+          "lists": [
+            {
+              "label": "Sexo",
+              "options": [
+                {
+                  "label": "Macho",
+                  "value": "macho",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Hembra",
+                  "value": "hembra",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "No sabe",
+                  "value": "no_sabe",
+                  "is_user_defined": false
+                }
+              ],
+              "list_key": "sexo",
+              "field_name": "sexo"
+            },
+            {
+              "label": "Tamaño",
+              "options": [
+                {
+                  "label": "Grande",
+                  "value": "grande",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Mediano",
+                  "value": "mediano",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Pequeño",
+                  "value": "pequeno",
+                  "is_user_defined": false
+                }
+              ],
+              "list_key": "tamano",
+              "field_name": "tamano"
+            },
+            {
+              "label": "Derivado a",
+              "options": [
+                {
+                  "label": "Clínica veterinaria",
+                  "value": "clinica_veterinaria",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Centro de protección animal",
+                  "value": "centro_proteccion",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "APA",
+                  "value": "apa",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Policía local",
+                  "value": "policia_local",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Agentes forestales",
+                  "value": "agentes_forestales",
+                  "is_user_defined": false
+                }
+              ],
+              "list_key": "derivado_a",
+              "field_name": "derivado_a"
+            }
+          ],
+          "model_id": "subject-control-emergencias/rescate-animal",
+          "module_id": "subject-control-emergencias/rescate-animal",
+          "module_name": "subject-control-emergencias/rescate-animal"
+        },
+        "type": "general-option-lists-by-module",
+        "user_id": null,
+        "feature_map_test": false
+      },
+      {
+        "id": "c0ebd16124e44412bb8a1bc9",
+        "name": "Listas de opciones | subject-control-emergencias/servicios-realizados",
+        "description": "Opciones que no son estatus para subject-control-emergencias/servicios-realizados.",
+        "is_active": true,
+        "state": null,
+        "ref": "configuration-general-option-lists-subject-control-emergencias-servicios-realizados",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": {},
+        "created_at": "2026-12-07T00:22:50.414Z",
+        "updated_at": "2026-12-07T00:22:50.414Z",
+        "is_system": false,
+        "model_id": "subject-control-emergencias/servicios-realizados",
+        "module_id": "subject-control-emergencias/servicios-realizados",
+        "value": {
+          "lists": [
+            {
+              "label": "Tipo de servicio",
+              "options": [
+                {
+                  "label": "Preventivo",
+                  "value": "preventivo",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Teleservicio",
+                  "value": "teleservicio",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Social",
+                  "value": "social",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Reunión / Formación",
+                  "value": "reunion_formacion",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Catástrofe",
+                  "value": "catastrofe",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Guardia",
+                  "value": "guardia",
+                  "is_user_defined": false
+                },
+                {
+                  "label": "Otro",
+                  "value": "otro",
+                  "is_user_defined": false
+                }
+              ],
+              "list_key": "tipo_servicio",
+              "field_name": "tipo_servicio"
+            }
+          ],
+          "model_id": "subject-control-emergencias/servicios-realizados",
+          "module_id": "subject-control-emergencias/servicios-realizados",
+          "module_name": "subject-control-emergencias/servicios-realizados"
+        },
+        "type": "general-option-lists-by-module",
+        "user_id": null,
+        "feature_map_test": false
+      }
+    ],
+    "total_elementos": 152,
+    "message": "Ruta encontrada",
+    "fv_denied": [
+      "custom_data",
+      "payload",
+      "value"
+    ]
+  },
+  "sin_sesion_status": 401
+}
