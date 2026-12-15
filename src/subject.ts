@@ -24,10 +24,12 @@ import { auto_increment_control_module } from "./modules/auto-increment-control/
 import { branchoffice_module } from "./modules/branchoffice/branchoffice.routes.ts";
 import { model_tracker_module } from "./modules/model-tracker/model-tracker.routes.ts";
 import { seed_demo } from "./seed.ts";
+import { CORONIUM_LOGO_ICON } from "./logo/coronium-logo.ts";
 
 export const SUBJECT = define_subject({
   id: "SUBJECT-configuracion",
   name: "Configuración",
+  icon: CORONIUM_LOGO_ICON,
   version: pkg.version,
   image: `ghcr.io/opus-perpetuus/subject-configuracion:${pkg.version}`,
   compat: { nox: ">=13.83.0", kit: "^13.0.0" },
