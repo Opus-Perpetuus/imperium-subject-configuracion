@@ -137,15 +137,6 @@ export const attachment_management_module = define_module({
       icon: "document",
     },
     {
-      id: "configuracion.module-management",
-      label: "Módulos",
-      order: 0,
-      pageId: "configuracion.module-management",
-      path: "module-management",
-      permission: "subject.configuracion.module-management.read",
-      icon: "document",
-    },
-    {
       id: "configuracion.status-option-control",
       label: "Opciones de estatus",
       order: 0,

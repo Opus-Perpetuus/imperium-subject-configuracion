@@ -13,7 +13,6 @@ import { menu_management_module } from "./modules/menu-management/menu-managemen
 import { configuration_module } from "./modules/configuration/configuration.routes.ts";
 import { interface_restriction_module } from "./modules/interface-restriction/interface-restriction.routes.ts";
 import { access_rights_module } from "./modules/access-rights/access-rights.routes.ts";
-import { module_management_module } from "./modules/module-management/module-management.routes.ts";
 import { debug_log_module } from "./modules/debug-log/debug-log.routes.ts";
 import { status_option_control_module } from "./modules/status-option-control/status-option-control.routes.ts";
 import { api_keys_module } from "./modules/api-keys/api-keys.routes.ts";
@@ -34,13 +33,13 @@ export const SUBJECT = define_subject({
   image: `ghcr.io/opus-perpetuus/subject-configuracion:${pkg.version}`,
   compat: { nox: ">=13.83.0", kit: "^13.0.0" },
   requires: { core: "13.83.0", front: "13.83.0" },
-  schema_version: 1,
+  schema_version: 2,
   menu_root: {
     id: "configuracion.root",
     label: "Configuración",
     order: 0,
   },
-  modules: [attachment_management_module, user_module, user_group_module, zpl_management_module, user_pin_module, epson_ticket_template_module, country_module, record_rules_module, tags_module, menu_management_module, configuration_module, interface_restriction_module, access_rights_module, module_management_module, debug_log_module, status_option_control_module, api_keys_module, custom_field_control_module, custom_pattern_condition_module, custom_pattern_increment_sequence_parts_module, auto_increment_control_module, branchoffice_module, model_tracker_module],
+  modules: [attachment_management_module, user_module, user_group_module, zpl_management_module, user_pin_module, epson_ticket_template_module, country_module, record_rules_module, tags_module, menu_management_module, configuration_module, interface_restriction_module, access_rights_module, debug_log_module, status_option_control_module, api_keys_module, custom_field_control_module, custom_pattern_condition_module, custom_pattern_increment_sequence_parts_module, auto_increment_control_module, branchoffice_module, model_tracker_module],
   seed: seed_demo,
 });
 

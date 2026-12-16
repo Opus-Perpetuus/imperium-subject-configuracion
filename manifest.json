@@ -119,14 +119,6 @@
       "label": "Editar Permisos de acceso"
     },
     {
-      "id": "subject.configuracion.module-management.read",
-      "label": "Ver Módulos"
-    },
-    {
-      "id": "subject.configuracion.module-management.write",
-      "label": "Editar Módulos"
-    },
-    {
       "id": "subject.configuracion.debug-log.read",
       "label": "Ver Logs del Sistema"
     },
@@ -295,15 +287,6 @@
           "order": 0,
           "path": "access-rights",
           "permission": "subject.configuracion.access-rights.read",
-          "icon": "document"
-        },
-        {
-          "id": "configuracion.module-management",
-          "label": "Módulos",
-          "pageId": "configuracion.module-management",
-          "order": 0,
-          "path": "module-management",
-          "permission": "subject.configuracion.module-management.read",
           "icon": "document"
         },
         {
@@ -491,11 +474,6 @@
       "permission": "subject.configuracion.access-rights.read"
     },
     {
-      "id": "configuracion.module-management",
-      "path": "module-management",
-      "permission": "subject.configuracion.module-management.read"
-    },
-    {
       "id": "configuracion.debug-log",
       "path": "debug-log",
       "permission": "subject.configuracion.debug-log.read"
@@ -568,7 +546,6 @@
     "configuration": "configuration",
     "interface-restriction": "interface-restriction",
     "access-rights": "access-rights",
-    "module-management": "module-management",
     "debug-log": "debug-log",
     "status-option-control": "status-option-control",
     "api-keys": "api-keys",
